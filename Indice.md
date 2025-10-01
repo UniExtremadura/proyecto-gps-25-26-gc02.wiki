@@ -3,7 +3,6 @@
 Bienvenido a la wiki del Proyecto de GPS para el proyecto Undersound. 
 Aquí encontrarás la información organizada en distintos apartados.
 
-## Índice
 - [Apartado 1: Introducción a la empresa](Empresa)
 - [Apartado 2: Equipo de trabajo y modelo de trabajo](Equipo)
 
