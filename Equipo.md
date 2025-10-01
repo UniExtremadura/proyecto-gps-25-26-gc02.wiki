@@ -1,0 +1,1 @@
+todos los datos dle equipo
