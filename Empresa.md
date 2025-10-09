@@ -1,3 +1,5 @@
+El presente documento la descripción de la empresa desarrolladora y el producto a realizar. Se establecen las bases conceptuales y estratégicas que guiarán el desarrollo del sistema, y la **naturaleza y propósito de la plataforma web** que se implementará.  
+
 # Definición de la Empresa de Desarrollo de Software
 
 **UnderSounds** es una empresa de desarrollo de software enfocada en la creación de soluciones innovadoras en el ámbito del **entretenimiento digital**.  
