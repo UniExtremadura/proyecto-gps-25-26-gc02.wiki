@@ -6,7 +6,7 @@ Aquí encontrarás la información organizada en distintos apartados.
 ## Indice
 - [Apartado 1: Introducción a la empresa](Empresa)
 - [Apartado 2: Equipo de trabajo y modelo de trabajo](Equipo)
-- [Apartado 3: Historias de Usuarios](Historias Usuarios)
+- [Apartado 3: Historias de Usuarios](Historias%20Usuarios)
 - [Apartado 4: Capacidad](Capacidad)
 - [Apartado 5: Backlogs](Backlogs)
 - [Apartado 6: Viabilidad](Viabilidad)
