@@ -4,7 +4,7 @@ El **Product Backlog** establece la **lista priorizada de funcionalidades y requ
 
 Por su parte, el **Sprint Backlog** detalla la **planificación específica de cada iteración**, desglosando las tareas asociadas a las historias de usuario seleccionadas, sus responsables, estimaciones y estados de avance. 
 
-# Product Backlogs
+# [Product Backlog](https://docs.google.com/spreadsheets/d/11i2l5YM-HwJeAwAru9SKi4b27fgn09WYma9iV_2BzCo/edit?usp=sharing)
 
 Tarea ID | Historia de Usuario | Estimado (horas) | Tipo | Prioridad | Sprint
 -- | -- | -- | -- | -- | --
@@ -52,7 +52,7 @@ HU37 | Como usuario o músico, quiero recuperar mi contraseña mediante un enlac
 HU38 | Como músico, quiero realizar publicaciones que puedan ser comentadas por otros usuarios, para interactuar con mi comunidad y recibir retroalimentación. | 10 | No Estructural | 2 | 3
 HU39 | Como músico, quiero crear encuestas dentro de mi comunidad, para conocer las opiniones o preferencias de mis seguidores. | 12 | No Estructural | 2 | 3
 ---
-# Sprint Backlogs
+# [Sprint Backlogs](https://docs.google.com/spreadsheets/d/11i2l5YM-HwJeAwAru9SKi4b27fgn09WYma9iV_2BzCo/edit?usp=sharing)
 
 ## Sprint 1
 ID Historia | Tarea | Responsable | Estimación (h) | Estado
