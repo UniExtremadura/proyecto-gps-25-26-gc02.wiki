@@ -1,3 +1,12 @@
+El presente apartado tiene como objetivo establecer el análisis cuantitativo del proyecto **UnderSounds**, abarcando la **estimación del esfuerzo del equipo**, el **cálculo de costes** y la **evaluación de la viabilidad global del desarrollo**.  
+
+A través de este análisis se busca garantizar una **planificación realista y sostenible**, fundamentada en la capacidad efectiva del equipo y en una proyección económica alineada con los estándares del mercado.  
+
+De este modo, se presentan las horas de trabajo disponibles por integrante, la distribución del esfuerzo por rol, la estimación del coste total por sprint y la validación de la viabilidad técnica y económica del proyecto.  
+
+Este enfoque permite asegurar un uso **óptimo de los recursos humanos y financieros**, contribuyendo a la **eficiencia y factibilidad** del desarrollo del sistema.
+
+
 # Cálculo del Esfuerzo del Equipo
 
 Para el cálculo del esfuerzo del equipo se tiene en cuenta a una integrante adicional perteneciente al equipo de **ASEE**, quien desempeñará el rol de **Developer**.  
@@ -13,12 +22,37 @@ A continuación, se detalla la estimación de horas diarias disponibles por inte
 | **Mila**    | 8             | 3.5             | 1               | 1.5               | 2                          |
 | **Total/Día** | —           | —               | —               | —                 | **9.5**                    |
 
-> 💡 **Nota:** El cálculo de horas-esfuerzo disponibles se obtiene restando al total diario de horas las dedicadas a otros proyectos, tiempo personal y actividades Scrum.
+> **Nota:** El cálculo de horas-esfuerzo disponibles se obtiene restando al total diario de horas las dedicadas a otros proyectos, tiempo personal y actividades Scrum.
 
 # Cálculo del Coste del Proyecto y Viabilidad
 
 Los costes por hora de cada integrante del equipo se calculan en función de su **rol**, tomando como referencia el **valor promedio del mercado actual**.  
 Al igual que en el cálculo del esfuerzo, el rol de **Developer** corresponde a una integrante que también participa en el equipo de **ASEE**.
+
+---
+
+# Estimación del Proyecto y Viabilidad
+
+Para la **estimación del proyecto**, se ha elaborado una tabla que refleja las **horas totales dedicadas a cada sprint**, calculadas en función de las historias de usuario asignadas y las horas estimadas para cada una de ellas.  
+
+| **Sprint** | **Total de horas** |
+|-------------|--------------------|
+| 1 | 22,5 |
+| 2 | 71 |
+| 3 | 30,5 |
+| **Total** | **124** |
+
+A partir de esta tabla, se determina que el proyecto requerirá un **total de 124 horas** para su desarrollo completo.
+
+Con base en esta estimación, se procede a analizar la **viabilidad del proyecto**, verificando si el tiempo disponible del equipo es suficiente para cubrir las tareas planificadas.  
+
+El cálculo se realiza comparando las **horas totales disponibles** frente a las **horas necesarias** para la ejecución del proyecto:
+
+- **Horas requeridas:** 124  
+- **Horas disponibles:** 190,5  
+- **Horas de holgura:** 66,5  
+
+Dado que el equipo cuenta con **un margen positivo de 66,5 horas**, se concluye que el proyecto es **totalmente viable**, con la posibilidad de incorporar **mejoras adicionales** o dedicar tiempo a la optimización y validación de funcionalidades sin comprometer el cronograma establecido.
 
 ---
 
