@@ -9,7 +9,7 @@ Aquí encontrarás toda la información relacionada con la planificación, desar
 - [Apartado 2: Equipo de trabajo y modelo de trabajo](Equipo) 
 - [Apartado 3: Historias de Usuarios](Historias%20Usuarios) 
 - [Apartado 4: Capacidad y Viabilidad](Capacidad%20y%20Viabilidad) 
-- [Apartado 5: Product Backlogs](Product%20Backlogs)
+- [Apartado 5: Backlogs](Backlogs)
 
 ---
 
