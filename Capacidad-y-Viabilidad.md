@@ -6,7 +6,6 @@ De este modo, se presentan las horas de trabajo disponibles por integrante, la d
 
 Este enfoque permite asegurar un uso **óptimo de los recursos humanos y financieros**, contribuyendo a la **eficiencia y factibilidad** del desarrollo del sistema.
 
-
 # Cálculo del Esfuerzo del Equipo
 
 Para el cálculo del esfuerzo del equipo se tiene en cuenta a una integrante adicional perteneciente al equipo de **ASEE**, quien desempeñará el rol de **Developer**.  
@@ -82,9 +81,7 @@ El **coste por hora** se ha calculado con base en un estudio del mercado laboral
 
 El coste semanal de cada rol se obtiene con la siguiente fórmula:
 
-\[
-\text{Total a la semana} = 5 \times ((\text{Actividades Scrum} + \text{Horas esfuerzo disponibles}) \times \text{Coste/hora})
-\]
+**Total a la semana** = 5 × ((Actividades SCRUM + Horas esfuerzo disponibles) × Coste/hora)
 
 ---
 
@@ -93,8 +90,6 @@ El coste semanal de cada rol se obtiene con la siguiente fórmula:
 En base a lo anterior, el **coste total del proyecto por sprint (una semana)** asciende a **2.305 €**.  
 Dado que el desarrollo se estructura en **tres sprints**, el **coste total estimado del proyecto** es de:
 
-\[
-6.915 € = 2.305 € \times 3
-\]
+6.915€ (2.305€ x 3).
 
 Por lo tanto, el proyecto **UnderSounds** resulta **viable económicamente**, manteniendo una distribución equilibrada del esfuerzo y un coste acorde al mercado actual para un equipo multidisciplinar de desarrollo ágil.
