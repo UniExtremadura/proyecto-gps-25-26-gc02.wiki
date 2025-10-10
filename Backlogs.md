@@ -1,3 +1,8 @@
+El presente apartado tiene como finalidad definir la **planificación operativa del proyecto**, a través de la elaboración del **Product Backlog** y el **Sprint Backlog** del sistema **UnderSounds**.  
+
+El **Product Backlog** establece la **lista priorizada de funcionalidades y requisitos** que conforman el alcance del proyecto, representados mediante historias de usuario que describen las necesidades del cliente y los objetivos del producto. Este backlog sirve como referencia principal para la organización del trabajo y la asignación de esfuerzos dentro del marco metodológico ágil adoptado.  
+
+Por su parte, el **Sprint Backlog** detalla la **planificación específica de cada iteración**, desglosando las tareas asociadas a las historias de usuario seleccionadas, sus responsables, estimaciones y estados de avance. 
 
 # Product Backlogs
 
@@ -46,9 +51,10 @@ HU36 | Como usuario, quiero consultar mi historial de reproducción, para saber 
 HU37 | Como usuario o músico, quiero recuperar mi contraseña mediante un enlace enviado a mi correo electrónico registrado, para poder acceder nuevamente a mi cuenta de manera segura si la olvido. | 12 | No Estructural | 4 | 3
 HU38 | Como músico, quiero realizar publicaciones que puedan ser comentadas por otros usuarios, para interactuar con mi comunidad y recibir retroalimentación. | 10 | No Estructural | 2 | 3
 HU39 | Como músico, quiero crear encuestas dentro de mi comunidad, para conocer las opiniones o preferencias de mis seguidores. | 12 | No Estructural | 2 | 3
+---
+# Sprint Backlogs
 
-# Spring Backlogs
-## Spring 1
+## Sprint 1
 ID Historia | Tarea | Responsable | Estimación (h) | Estado
 -- | -- | -- | -- | --
 HU-1 | Crear un endpoint que devuelva todos los elementos de la web, así como los artistas y las comunidades. | Rina | 3 | Pendiente
@@ -59,7 +65,7 @@ HU-16 | Crear un bucket para almacenar las fotos de perfil del usuario en Azure 
 HU-19 | Crear una base de datos para almacenar los datos de las comunidades (usuarios miembros, mensajes, palabras vetadas, etc). | Jose | 4 | Pendiente
 HU-2 | Crear un bucket para almacenar las pistas de audio de las canciones en Azure o en AWS. | Ada | 1.5 | Pendiente
 HU-3 | Crear una base de datos para los datos de los usuarios. | Manuel | 4 | Pendiente
-## Spring 2
+## Sprint 2
 ID Historia | Tarea | Responsable | Estimación (h) | Estado
 -- | -- | -- | -- | --
 HU-11 | Crear endpoint que devuelva el número de reproducciones totales de un elemento del artista. | Rina | 1 | Pendiente
@@ -94,7 +100,7 @@ HU-4 | Crear endpoint para añadir el elemento a la tabla usuario_tiene_elemento
 HU-4 | Crear endpoint para eliminar el elemento de la cesta del usuario. | Manuel | 1 | Pendiente
 HU-5 | Crear endpoint para añadir el contenido a favoritos del usuario. | Manuel | 1 | Pendiente
 HU-6 | Crear endpoint para añadir el elemento a la lista de deseos del usuario. | Manuel | 1 | Pendiente
-## Spring 3
+## Sprint 3
 ID Historia | Tarea | Responsable | Estimación (h) | Estado
 -- | -- | -- | -- | --
 HU-1 | Modificar código del filtro del catálogo para adaptarlo al nuevo endpoint. | Manuel | 4 | Pendiente
