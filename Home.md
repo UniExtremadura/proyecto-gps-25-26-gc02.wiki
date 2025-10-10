@@ -1,17 +1,24 @@
-# Documentación del Proyecto
-
-Bienvenido a la wiki del Proyecto de GPS para el proyecto Undersound. 
-Aquí encontrarás la información organizada en distintos apartados.
-
-## Indice
-- [Apartado 1: Introducción a la empresa](Empresa)
-- [Apartado 2: Equipo de trabajo y modelo de trabajo](Equipo)
-- [Apartado 3: Historias de Usuarios](Historias%20Usuarios)
-- [Apartado 4: Capacidad y Viabilidad](Capacidad%20y%20Viabilidad)
-- [Apartado 5: Backlogs](Backlogs)
+¡Bienvenido a la **Wiki del Proyecto GPS - UnderSounds**!  
+Aquí encontrarás toda la información relacionada con la planificación, desarrollo y gestión del proyecto, organizada en secciones temáticas para facilitar la navegación.
 
 ---
 
-## Descripción general
-Este documento sirve como índice principal.  
-Haz clic en los apartados para ver más detalles.
+# Índice General
+
+- [Apartado 1: Introducción a la empresa](Empresa) 
+- [Apartado 2: Equipo de trabajo y modelo de trabajo](Equipo) 
+- [Apartado 3: Historias de Usuarios](Historias%20Usuarios) 
+- [Apartado 4: Capacidad y Viabilidad](Capacidad%20y%20Viabilidad) 
+- [Apartado 5: Product Backlogs](Product%20Backlogs)
+
+---
+
+## Descripción General
+
+Este documento actúa como **índice principal de la documentación del proyecto UnderSounds**, sirviendo como punto de partida para acceder a cada sección.  
+
+Cada apartado profundiza en un aspecto específico del desarrollo, desde la **definición de la empresa y su producto**, hasta la **planificación ágil, esfuerzo del equipo y backlog del producto**, garantizando una visión completa y estructurada del proyecto.
+
+---
+
+> **Consejo:** Puedes navegar entre los apartados directamente desde los enlaces del índice o usando el menú lateral de la wiki.
