@@ -95,10 +95,10 @@ Por otro lado, se observa un **porcentaje elevado de tareas no asignadas**, ya q
 Cada historia de usuario puede tener **varios responsables**, lo que impide asignar un único miembro. Además, las subtareas heredan el responsable de su tarea principal.  
 Se intentó eliminar el campo de *responsable*, pero **no fue posible** debido a las limitaciones de configuración de Jira.
 
-![Gráfico con la carga de trabajo de cada miembro del equipo.](url)
+![Gráfico con la carga de trabajo de cada miembro del equipo.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/cargaTra1.png)
 > **Figura 1.**  Gráfico con la carga de trabajo de cada miembro del equipo._
 
-![Continuación del gráfico de la figura 1.](url)
+![Continuación del gráfico de la figura 1.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/cargaTra2.png)
 > **Figura 2.**  Continuación del gráfico de la figura 1._
 
 ## Tabla de Asignación de Tareas por Sprint
@@ -107,7 +107,7 @@ En la siguiente tabla se muestra el **responsable asignado de cada tarea**, junt
 
 ---
 
-### 🟢 Sprint 1
+### Sprint 1
 
 | Sprint | ID Historia | Tarea | Responsable | Estimación (h) | Estado |
 |:-------:|:-------------|:------|:-------------|:----------------:|:--------|
@@ -138,7 +138,7 @@ En la siguiente tabla se muestra el **responsable asignado de cada tarea**, junt
 
 ---
 
-### 🟠 Sprint 2
+### Sprint 2
 
 | Sprint | ID Historia | Tarea | Responsable | Estimación (h) | Estado |
 |:-------:|:-------------|:------|:-------------|:----------------:|:--------|
@@ -169,7 +169,7 @@ En la siguiente tabla se muestra el **responsable asignado de cada tarea**, junt
 
 ---
 
-### 🔵 Sprint 3
+### Sprint 3
 
 | Sprint | ID Historia | Tarea | Responsable | Estimación (h) | Estado |
 |:-------:|:-------------|:------|:-------------|:----------------:|:--------|
@@ -197,8 +197,8 @@ En la siguiente tabla se muestra el **responsable asignado de cada tarea**, junt
 En la siguiente imagen se pueden observar los **tipos de actividades** que se han utilizado en la gestión de los sprints.  
 Como se ha mencionado anteriormente, se han empleado los siguientes tipos: **historias épicas**, **historias de usuario**, **tareas** y **subtareas**.
 
-![Gráfico que muestra el porcentaje de los tipos de actividades presentes en este proyecto JIRA.](url)
-> **Figura 3.** Gráfico que muestra el porcentaje de los tipos de actividades presentes en este proyecto JIRA.
+![Gráfico que muestra el porcentaje de los tipos de actividades presentes en este proyecto JIRA.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/tipoTrabajo.png)
+> **Figura 3.** _Gráfico que muestra el porcentaje de los tipos de actividades presentes en este proyecto JIRA._
 
 ---
 
@@ -207,6 +207,6 @@ Este diagrama no aporta información relevante sobre la evolución del proyecto,
 
 Por tanto, el sistema todavía **no ha podido generar información ni métricas asociadas** al desarrollo, lo cual se espera obtener tras el inicio del primer sprint.
 
-![Diagrama de Flujo de este proyecto JIRA.](url)
-> **Figura 4.** Diagrama de Flujo de este proyecto JIRA.
+![Diagrama de Flujo de este proyecto JIRA.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/diaFlujo.png)
+> **Figura 4.** _Diagrama de Flujo de este proyecto JIRA._
 
