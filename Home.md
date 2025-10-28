@@ -10,6 +10,8 @@ Aquí encontrarás toda la información relacionada con la planificación, desar
 - [Apartado 3: Historias de Usuarios](Historias%20Usuarios) 
 - [Apartado 4: Capacidad y Viabilidad](Capacidad%20y%20Viabilidad) 
 - [Apartado 5: Backlogs](Backlogs)
+- [Apartado 6: Informes](Informes) 
+- [Apartado 7: Actas](Actas)
 
 ---
 
