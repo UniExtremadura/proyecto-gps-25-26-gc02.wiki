@@ -210,3 +210,256 @@ Por tanto, el sistema todavía **no ha podido generar información ni métricas 
 ![Diagrama de Flujo de este proyecto JIRA.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/diaFlujo.png)
 > **Figura 4.** _Diagrama de Flujo de este proyecto JIRA._
 
+# Práctica 3
+
+A continuación, se presenta el informe correspondiente a la **Práctica
+3**, centrado en el **seguimiento y control del proyecto** mediante las
+métricas proporcionadas por **Jira**, así como en la **configuración e
+integración con GitHub**.\
+Este apartado continúa la línea documental de las prácticas anteriores,
+manteniendo la trazabilidad del proyecto bajo el marco metodológico
+definido.
+
+------------------------------------------------------------------------
+
+## 1. Introducción
+
+El presente documento tiene como objetivo **exponer el seguimiento y
+control del proyecto** a través de la herramienta de gestión empleada:
+**Jira**.
+
+El análisis se divide en dos bloques principales:
+
+1.  **Revisión de las métricas e informes generados por Jira** durante
+    los tres primeros sprints.\
+    Se interpretan los diagramas de:
+
+    -   Trabajo realizado (*Burn-up*).
+    -   Trabajo pendiente (*Burn-down*).
+    -   Velocidad del equipo (*Velocity Chart*).
+    -   Flujo acumulado (*Cumulative Flow Diagram*).
+
+    Este análisis permite **justificar desviaciones temporales**,
+    identificar bloqueos y explicar las decisiones organizativas tomadas
+    conforme a las directrices de la asignatura.
+
+2.  **Descripción de la integración técnica entre Jira y GitHub**,
+    detallando:
+
+    -   El proceso de vinculación entre ambas plataformas.
+    -   Las funcionalidades habilitadas tras la integración.
+    -   Las **ventajas operativas** obtenidas, especialmente en términos
+        de trazabilidad y coordinación del equipo.
+
+------------------------------------------------------------------------
+
+## 2. Análisis de informes de Jira
+
+En este apartado se analizan los distintos diagramas proporcionados por
+Jira, correspondientes al avance del proyecto durante los tres primeros
+sprints.
+
+------------------------------------------------------------------------
+
+### 2.1. Diagrama de informe de trabajo (*Burn-up Report*)
+
+Este tipo de informe presenta los siguientes elementos:
+
+-   **Línea roja horizontal:** representa el **alcance total del
+    trabajo** del sprint.
+-   **Línea gris diagonal:** indica el **flujo ideal** de trabajo.
+-   **Línea verde:** muestra el **trabajo realmente completado** por el
+    equipo.
+-   **Eje X:** días del sprint.
+-   **Eje Y:** estimación del esfuerzo (horas).
+
+------------------------------------------------------------------------
+
+![Diagrama de trabajo completado (Sprint 1)](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/trabajoComSpring1.jpg)
+
+#### **Figura 1. Informe del trabajo completado (Sprint 1)**
+
+En base al informe generado se observa en el último día del sprint como se han “terminado” todas las tareas. Esto se debe a que por problemas de organización y en base a las instrucciones del profesorado, estas tareas se han dado por finalizadas. 
+
+Con respecto a los cambios generados en la rama de GitHub, no se ven reflejados, debido a que han sido trabajados en local. En versiones posteriores más estables se realizarán los commits correspondientes.
+
+------------------------------------------------------------------------
+
+![Diagrama de trabajo completado (Sprint 2)](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/trabajoComSpring2.jpg)
+
+#### **Figura 2. Informe del trabajo completado (Sprint 2)**
+
+En el sprint 2 se ve que la línea que marca el trabajo hecho (verde) no alcanza el trabajo estimado del sprint. Esto se debe a que algunas no han podido ser terminadas o se encontraban en ejecución, así que han pasado al siguiente sprint. 
+
+El día 13 de noviembre se debió haber cerrado el sprint 2, pero al haber un retraso en la entrega de la asignatura, se ha decidido no darlo por finalizado. Por esta razón, marca como “Planned end” la línea vertical gris. 
+
+Los días donde se nota una subida abrupta de tareas completadas corresponden a aquellos días que se ha estado en reunión y se han ido revisando en conjunto aquellas actividades ya realizadas. 
+
+------------------------------------------------------------------------
+
+![Diagrama de trabajo completado (Sprint 3)](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/trabajoComSpring3.jpg)
+
+#### **Figura 3. Informe del trabajo completado (Sprint 3)**
+
+El diagrama de la figura 4 corresponde al ocurre una situación similar al caso anterior. Se marca el día 20 de noviembre como “Planned end”, ya que tampoco se ha dado por cerrado este sprint por el retraso de la entrega. 
+
+Se observa que el día 23 de noviembre hay un alza en las tareas realizadas, debido a que se han dado de alta en la reunión de equipo de ese día. 
+
+------------------------------------------------------------------------
+
+### 2.2. Diagrama de trabajo pendiente (*Burn-down Report*)
+
+Este informe incluye:
+
+-   **Línea roja:** trabajo pendiente diario.
+-   **Línea gris diagonal:** flujo ideal de reducción.
+-   **Ejes:**
+    -   X → días del sprint
+    -   Y → horas estimadas
+
+------------------------------------------------------------------------
+
+![Diagrama de trabajo pendiente (Sprint 1)](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/trabajoPenSpring1.jpg)
+
+#### **Figura 4. Diagrama de trabajo pendiente (Sprint 1)**
+
+En la figura mencionada se ha recopilado el trabajo pendiente del primer sprint. Se puede observar como la línea del trabajo pendiente desciende a lo largo de los días y en el último día tiene una bajada abrupta. Lo anterior se debe a que esta gráfica es la inversa de la anterior, por lo tanto, como hemos dado por finalizadas las tareas del sprint el último día, en esta gráfica va disminuyendo el trabajo restante del sprint. 
+
+------------------------------------------------------------------------
+
+![Diagrama de trabajo pendiente (Sprint 2)](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/trabajoPenSpring2.jpg)
+
+#### **Figura 5. Diagrama de trabajo pendiente (Sprint 2)**
+
+En la figura anterior se muestra el trabajo pendiente con respecto al sprint 2. Al igual que en el gráfico de trabajo realizado, hay bajadas abruptas aquellos días donde hubo reunión, que se han dado por finalizadas tareas de forma conjunta
+
+Tal y como reflejaba el informe de trabajo realizado, **no se pudieron
+finalizar todas las tareas**, por lo que parte de ellas se trasladaron
+al Sprint 3.
+
+------------------------------------------------------------------------
+
+![Diagrama de trabajo pendiente (Sprint 3)](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/trabajoPenSpring3.jpg)
+
+#### **Figura 6. Diagrama de trabajo pendiente (Sprint 3)**
+
+En el diagrama anterior se observa como **no se completaron todas las tareas**. Aunque se marque como finalizado, al retrasarse la entrega, se retrasa por tanto el cierre de este sprint. 
+
+No supone un gran problema que no se hayan terminado todas las tareas del sprint, debido a que aún no se ha comenzado oficialmente las tareas de este. Por lo tanto, nos favorece que algunas de estas tareas hayan sido terminadas, ya que supone menos trabajo para la siguiente entrega. 
+
+------------------------------------------------------------------------
+
+### 2.3. Informe de velocidad (*Velocity Report*)
+
+Elementos del informe:
+
+-   **Barra gris:** cantidad de trabajo estimado al inicio del sprint.
+-   **Barra verde:** cantidad de trabajo realmente completado.
+-   **Eje X:** sprint.
+-   **Eje Y:** horas estimadas.
+
+------------------------------------------------------------------------
+
+![Diagrama de Información de velocidad del Sprint 1](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/informeVelocidad.jpg)
+
+#### **Figura 7. Información de velocidad del Sprint 1**
+
+Se puede observar que en el diagrama anterior, ambas barras coinciden, lo que simboliza que la cantidad de trabajo completada (barra verde) es la misma que el trabajo propuesto a realizar en el sprint. Esto se interpreta como un **dato positivo**.
+
+Los datos del Sprint 2 y Sprint 3 **no aparecen** porque estos no han
+sido cerrados formalmente.\
+El equipo decidió mantenerlos abiertos para poder medir adecuadamente
+las actividades pendientes y porque aún faltan tareas relacionadas con
+el frontend.
+
+------------------------------------------------------------------------
+
+### 2.4. Diagrama de flujo acumulado (*Cumulative Flow Diagram*)
+
+![Diagrama de flujo acumulado](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/diagramaFlujo.jpg)
+
+#### **Figura 8. Diagrama de flujo acumulado**
+
+El diagrama muestra la distribución de actividades según su estado:
+
+-   **Por hacer** (lila)
+-   **En curso** (cian)
+-   **Listo** (verde)
+
+En el eje X se representan los días y en el eje Y el total de
+actividades.
+
+En el diagrama anterior se han recopilado las tareas totales, es decir, desde el sprint 1 al sprint 3, como se puede ver en las fechas del eje horizontal. Actualmente, como se ha dado por finalizado el primer sprint junto, dado por terminadas todas las tareas, en verde se encuentran marcadas todas las actividades del primer sprint y en cian las que se están realizando, que corresponden al segundo sprint.
+
+En base a lo observado, se puede inferir que aún quedan más de la mitad de las tareas por hacer, pero eso se debe a que aún quedan dos sprints.
+
+------------------------------------------------------------------------
+
+## 3. Configuración de la conexión con GitHub
+
+En este apartado se detalla el proceso de integración entre **Jira** y
+**GitHub**, así como las funcionalidades habilitadas tras la
+vinculación.
+
+------------------------------------------------------------------------
+
+### 3.1. Pasos seguidos
+
+1.  Se instaló la extensión Jira para GitHub llamado **GitHub for Atlassian**, disponible en el
+    [Marketplace de Atlassian](https://marketplace.atlassian.com/apps/1219592/github-for-atlassian).\
+    Dentro de ese enlace se selecciona la opción de *Get it Now* y ya estaría instalada la extensión.  A continuación se muestra la opción.
+
+![Extension disponible en Marketpalce](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/gitHubAtlassian.png)
+
+    > **Figura 9. Opción para obtener GitHub en Jira.** 
+
+2.  Tras la instalación, se accedió a Jira para verificar la conexión.\
+    Para ello se revisó cualquier tarea del proyecto, comprobando el
+    apartado **Desarrollo**, donde aparecen las opciones habilitadas por
+    GitHub.
+
+![Opciones disponibles para GitHub](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/pruebaDeGit.png)
+
+    > **Figura 10. Opciones disponibles tras conectar GitHub con Jira.**
+
+Las funciones más relevantes son:
+
+------------------------------------------------------------------------
+
+#### **Crear rama**
+
+Permite vincular una subtarea con una rama específica en GitHub.\
+En el proyecto se trabaja con:
+
+-   Rama **main**
+-   Rama **developer**, de la cual se desprenden ramas individuales por
+    historia de usuario.
+
+Cada historia de usuario contiene tareas, que se vinculan mediante Jira.
+
+------------------------------------------------------------------------
+
+#### **Crear confirmación**
+
+Crear confirmación permite preparar un mensaje para la realización de commits con solo presionarlo. Dependiendo de la tarea, el mensaje de commits varía.
+
+------------------------------------------------------------------------
+
+### 3.2. Ventajas
+
+A continuación, se detallan las principales ventajas observadas tras
+conectar Jira y GitHub:
+
+1.  **Trazabilidad completa del trabajo**\
+    Es posible enlazar commits, ramas y *pull requests* con las issues
+    de Jira, permitiendo identificar qué cambios de código se
+    corresponden con cada tarea, problema o historia de usuario.
+
+2.  **Mayor visibilidad para todo el equipo**
+    Permite que cada persona del equipo sepa qué historia de usuario está trabajando y de qué subtareas específicas debe encargarse. Pudiendo vincularla con la rama de trabajo.
+
+3.  **Automatización y control**
+    Con la opción de “crear confirmación”, se ahorra tiempo en la realización de commits.
+
+4.  **Colaboración más fluida**
+    Los diferentes participantes pueden identificar más rápido los problemas que surgen a partir de las demás tareas, es decir, los miembros del equipo saben en qué deben trabajar y dónde están los bloqueos.
