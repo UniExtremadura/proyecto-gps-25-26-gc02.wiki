@@ -91,3 +91,202 @@ En calidad de secretaria, **Ada Xiang Ramos** procede a la redacción del acta c
 - **Manuel** se encargará de pasar las subtareas a **JIRA**.
 
 ---
+
+# Práctica 3
+
+A continuación, se presentan las actas correspondientes a la **Práctica
+3**, redactadas por la secretaria del equipo, **Ada Xiang Ramos**, y
+firmadas por todos los miembros presentes en cada sesión.
+
+------------------------------------------------------------------------
+
+## Acta 1
+
+**Día:** 29/10/2025\
+**Hora:** 17:30\
+**Miembros presentes:** Todos
+
+En calidad de secretaria, **Ada Xiang Ramos** procede a la redacción del
+acta correspondiente a fecha **29 de octubre de 2025**, donde se
+recogerá el contenido realizado en la reunión y las decisiones tomadas.
+
+### Lista de tareas
+
+-   [X] ~~Crear organización en **JIRA**~~
+-   [X] ~~Crear espacio en **JIRA**~~
+-   [X] ~~Añadir **3 sprints**~~
+-   [X] ~~Añadir **Historias Épicas**~~
+-   [ ] Añadir **Historias de Usuario** a cada Historia Épica
+-   [ ] Añadir **tareas** a cada Historia de Usuario
+-   [ ] Añadir **subtareas** en las tareas
+-   [ ] Añadir **etiquetas**
+-   [ ] Añadir **descripciones**
+-   [ ] Añadir **responsables** a las tareas
+
+### Contenidos de la reunión
+
+-   Organización inicial del espacio de trabajo en **JIRA** y
+    configuración del proyecto.
+-   Planificación de los elementos principales del backlog y estructura
+    de trabajo.
+
+### Decisiones tomadas
+
+-   Se ha acordado distribuir las tareas de configuración entre los
+    miembros del equipo para avanzar de manera eficiente.
+
+------------------------------------------------------------------------
+
+## Acta 2
+
+**Día:** 5/11/2025\
+**Hora:** 17:30\
+**Miembros presentes:** Todos
+
+En calidad de secretaria, **Ada Xiang Ramos** procede a la redacción del
+acta correspondiente a fecha **5 de noviembre de 2025**, donde se
+recogerá el contenido realizado en la reunión y las decisiones tomadas.
+
+### Lista de tareas
+
+-   [X] ~~Crear organización en **JIRA**~~
+-   [X] ~~Crear espacio en **JIRA**~~
+-   [X] ~~Añadir **3 sprints**~~
+-   [X] ~~Añadir **Historias Épicas**~~
+-   [X] ~~Añadir **Historias de Usuario** a cada Historia Épica~~
+-   [X] ~~Añadir **tareas** a cada Historia de Usuario~~
+-   [ ] Añadir **subtareas** en las tareas
+-   [ ] Añadir **etiquetas**
+-   [ ] Añadir **descripciones**
+-   [ ] Redactar **informe de la entrega 3**
+-   [X] ~~Mover tareas al siguiente sprint~~
+
+### Contenidos de la reunión
+
+-   Revisión del avance del sprint y análisis del estado de las tareas
+    asignadas.
+-   Se ha observado un **retraso significativo** respecto a lo
+    planificado.
+
+### Decisiones tomadas
+
+-   Se ha decidido contactar con el profesorado para solicitar
+    orientación.
+-   Tras recibir respuesta, se ha acordado **trasladar las tareas
+    restantes al siguiente sprint**.
+
+------------------------------------------------------------------------
+
+## Acta 3
+
+**Día:** 12/11/2025\
+**Hora:** 17:30\
+**Miembros presentes:** Todos
+
+En calidad de secretaria, **Ada Xiang Ramos** procede a la redacción del
+acta correspondiente a fecha **12 de noviembre de 2025**, donde se
+recogerá el contenido realizado en la reunión y las decisiones tomadas.
+
+### Lista de tareas
+
+-   [X] ~~Crear organización en **JIRA**~~
+-   [X] ~~Crear espacio en **JIRA**~~
+-   [X] ~~Añadir **3 sprints**~~
+-   [X] ~~Añadir **Historias Épicas**~~
+-   [X] ~~Añadir **Historias de Usuario** a cada Historia Épica~~
+-   [X] ~~Añadir **tareas** a cada Historia de Usuario~~
+-   [X] ~~Añadir **subtareas** en las tareas~~
+-   [X] ~~Añadir **etiquetas**~~
+-   [X] ~~Añadir **descripciones**~~
+-   [ ] Redactar **informe de la entrega 3**
+-   [X] ~~Mover tareas al siguiente sprint~~
+
+### Contenidos de la reunión
+
+-   Avance en las tareas pendientes.
+-   Inicio del análisis de los **gráficos generados por JIRA**.
+
+### Decisiones tomadas
+
+-   Se ha acordado **no redactar la interpretación de los gráficos**
+    hasta el sábado, cuando los datos sean más estables.
+
+------------------------------------------------------------------------
+
+## Acta 4
+
+**Día:** 19/11/2025\
+**Hora:** 17:30\
+**Miembros presentes:** Todos
+
+En calidad de secretaria, **Ada Xiang Ramos** procede a la redacción del
+acta correspondiente a fecha **19 de noviembre de 2025**, donde se
+recogerá el contenido realizado en la reunión y las decisiones tomadas.
+
+### Lista de tareas
+
+-   [X] ~~Crear organización en **JIRA**~~
+-   [X] ~~Crear espacio en **JIRA**~~
+-   [X] ~~Añadir **3 sprints**~~
+-   [X] ~~Añadir **Historias Épicas**~~
+-   [X] ~~Añadir **Historias de Usuario** a cada Historia Épica~~
+-   [X] ~~Añadir **tareas** a cada Historia de Usuario~~
+-   [X] ~~Añadir **subtareas** en las tareas~~
+-   [X] ~~Añadir **etiquetas**~~
+-   [X] ~~Añadir **descripciones**~~
+-   [ ] Redactar **informe de la entrega 3**
+-   [X] ~~Mover tareas al siguiente sprint~~
+-   [X] ~~Finalizar tareas del microservicio de **Comunidad**~~
+-   [ ] Realizar **commits**
+
+### Contenidos de la reunión
+
+-   Avance en la documentación de la entrega 3.
+-   Finalización del microservicio de Comunidad.
+-   Trabajo adicional en tareas pendientes.
+-   Planificación de una reunión futura para commits.
+
+### Decisiones tomadas
+
+-   Se ha establecido el **sábado 22 de noviembre** como día de reunión
+    para realizar los commits.
+
+------------------------------------------------------------------------
+
+## Acta 5
+
+**Día:** 23/11/2025\
+**Hora:** 10:00\
+**Miembros presentes:** Todos
+
+En calidad de secretaria, **Ada Xiang Ramos** procede a la redacción del
+acta correspondiente a fecha **23 de noviembre de 2025**, donde se
+recogerá el contenido realizado en la reunión y las decisiones tomadas.
+
+### Lista de tareas
+
+-   [X] ~~Crear organización en **JIRA**~~
+-   [X] ~~Crear espacio en **JIRA**~~
+-   [X] ~~Añadir **3 sprints**~~
+-   [X] ~~Añadir **Historias Épicas**~~
+-   [X] ~~Añadir **Historias de Usuario** a cada Historia Épica~~
+-   [X] ~~Añadir **tareas** a cada Historia de Usuario~~
+-   [X] ~~Añadir **subtareas** en las tareas~~
+-   [X] ~~Añadir **etiquetas**~~
+-   [X] ~~Añadir **descripciones**~~
+-   [X] ~~Redactar **informe de la entrega 3**~~
+-   [X] ~~Mover tareas al siguiente sprint~~
+-   [X] ~~Finalizar tareas del microservicio de **Comunidad**~~
+-   [X] ~~Realizar **commits**~~
+
+### Contenidos de la reunión
+
+-   Finalización de la documentación de la tercera entrega.
+-   Realización de commits.
+-   Avances en tareas pendientes.
+
+### Decisiones tomadas
+
+-   Se ha decidido **posponer la integración de encuestas en las
+    comunidades de artistas** para una futura iteración.
+
