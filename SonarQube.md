@@ -40,7 +40,26 @@ Contamos con commits iniciales para la preparacion del repositorio para SonarQub
 > Nota: Se puede observar varios Update de estos archivos, ya que inicialmente fallo el análisis dando un error en build.yml, después se soluciono solo. Parece que SonarQube le falla las primeras conexiones hasta que se hace otros push.
 
 ### Lista commits realizado para explicar cada issues solucionado:
-* asddas
+* fixed/Error de propieties del microservicio contenido en un raw de json y token par las pruebas (aunque no es erroneo ya que esta caducado):
+   - Dentro de las pruebas de Postman se habia copiado en el body de una de las llamadas el .properties del microservicio contenido, se soluciono borrandolo
+   - Dentro de las pruebas de Postman se encontraba un token CADUCADO para las pruebas, se sustituyo por tokenDelUsuario
+* fixed/Mejora de calidad parseInt a Number.parseInt
+   - Dentro de los controller se empleaba parseInt, se busco y remplazo por Number.parseInt
+* fixed/Eliminar errores de fiabilidad
+   - Dentro de cesta.service y cesta.dto se empleaba parseFloat, se busco y remplazo por Number.parseFloat
+   - Dentro de firebase.js se empleaba replace para preparar la KEY privada de Firebase, se soluciono remplazándolo por replaceAll
+* fixed/Eliminar errores de fiabilidad nuevo
+   - Dentro de firebase.js se surgio un nuevo issues de fiabilidad, referente a la expresion regular empleada en replaceAll, para mas fiabilidad se altero la expresion regular de replaceAll(/\\n/g, '\n') a replaceAll('\\n', '\n')
+* fixed/Uso de conjunto en vez de lista
+   - Dentro de util/separarDataUsuarioArtista, se emplea una lista en vez de un conjunto, alteramos la función para emplear un conjunto ya que es más seguro para evitar que se duplique atributos.
+* fixed/Empleo de top-level await
+   - Dentro de script/getToken, se empleaba la llamada a la función main, se soluciono actualizando el código para emplear un top-level await.
+* fixed/Emplear node:
+   - Dentro de swagger.js, se empleaba la importaciones de path y url, estas estan desactualizado ya que aunque funciona se debe emplear node:path y node:url.
+* fixed/Eliminar fiabilidad media, simplemente reducir las condiciones
+   - Dentro del microservicio se usaba condiciones que pueden simplificarse, se alteraron simplificandolo. Por ejemplo: !user.artista || !user.artista.idgenero -> !user.artista?.idgenero.
+* fixed/Visualizacion de errores del catch
+   - Dentro varios catch se recogía el error de los try pero no se empleaba, como mejora de monitorización y solución se decidió añadir console.log(error) en todos los catch.
 
 
 ## Contenido
