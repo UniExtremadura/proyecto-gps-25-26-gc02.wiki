@@ -7,13 +7,57 @@ La incorporación de esta herramienta, en los repositorios de los microservicios
 # Microservicios analizados con SonarQube
 
 ## Frontend
-En este microservicio se evalúa la calidad del código del cliente web, comprobando estructuras, patrones de diseño, mantenibilidad y posibles malas prácticas que puedan afectar al rendimiento o a la experiencia del usuario.
+Aquí se analiza la calidad del código empleado en el microservicio [frontend](https://github.com/RinaHodge/Frontend), verificando la correcta implementación de validaciones, seguridad, manejo de datos sensibles y consistencia en las operaciones de autenticación y autorización.  
+
+Para mejorar el control de calidad, se realizó un **fork** del proyecto [original](https://github.com/RinaHodge/Frontend) creando el nuevo repositorio dentro de mis repositorios —> [frontend_SQ](https://github.com/uni-msg/GC02-GPS25_Frontend_SQ) 
+
+Se configuró la conexión entre GitHub y SonarQube según lo explicado en el laboratorio, utilizando GitHub Actions para automatizar el análisis en cada push o pull request.
+
+Inicialmente el microservicio presento un total de **456 issues** de las cuales se han arreglado **10 issues** (_figura 1 y 2_)
+
+![Diagrama de issues del microservicio Frontend.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/fixedFrontend.png)
+> **Figura 1.** _Diagrama de issues del microservicio Frontend._
+
+![Estado de issues del microservicio Frontend.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/frontend1_sonar.png)
+> **Figura 2.** _Estado de issues del microservicio Frontend._
+
+> Nota: este microservicio presenta la cantidad más amplia de issues ya que es el mayor de todos y el que menos tiempo se tuvo para pulir, no obstante se presentaba muchos issues referentes a la complejidad de los componentes. Esas issues solo seria solucionables modulando más los componente o diciéndole a SonarQube que acepte ficheros con complejidad mas alta.
+
+A partir de ese momento, se procedió a la revisión de los *issues* y registrando cada grupo de correcciones con commits descriptivos usando el patrón(_figura 3_)
+* commit -m "fixed/<información>"
+
+![Commits fixed de issues del microservicio Frontend.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/commitIssuesFrontend.png)
+> **Figura 3.** _Commits fixed de issues del microservicio Frontend._
+
+Contamos con commits iniciales para la preparación del repositorio para SonarQube:
+* Create build.yml -> configuración del Actions 
+* Create sonar-project.properties -> configuración del proyecto para sonar
+
+### Lista commits realizado para explicar cada issues solucionado:
+* fixed/Token caducado comentado en el codigo
+   - Dentro de CrearElem.js se encontraba una variable con un token CADUCADO para las pruebas del componentes mientras el registro se preparaba, se soluciono eliminandolo ya que no es util.
+* fixed/parseInt a Number.parseInt en estadisticaService
+   - Dentro de EstadisticaService.js se encontraba un gran conjunto de llamadas a parseInt, como buena practica es recomendable emplear Number.parseInt, se sustituyo las 7 llamadas a parseInt por Number.parseInt.
+* fixed/className mal puesto App.js
+   - Dentro de App.js se encontraba mal escrito el atributo className de react, que define las clases dentro de las estructuras html, este error se soluciono escribiendo correctamente el atributo. No se descubrió en el desarrollo ya que el componente App.js ya no esta en uso, lo mas correcto seria eliminarlo.
+* fixed/parseFloat a Number.parseFloat en cesta.js
+   - Dentro de cesta.js se encontraba un 3 llamadas a parseFloat, como buena practica es recomendable emplear Number.parseFloat, se sustituyo las llamadas a parseFloatpor Number.parseFloat.
+* fixed/doble background en Soporte.css
+   - Dentro de Soporte.css se encontraba definido doblemente el atributo background, se soluciono eliminando la primera llamada, la segunda definición emplea un var(--blanco-color) que es una manera más correcta de emplear css.
+* fixed/doble background en Perfil.css
+   - Dentro de Perfil.css se encontraba definido doblemente el atributo background, se soluciono eliminando la primera llamada, la segunda definición emplea un var(--blanco-color) que es una manera más correcta de emplear css.
 
 ## Usuarios
 Aquí se analiza la calidad del código empleado en el microservicio [usuarios](https://github.com/UniExtremadura/GC02-GPS25_Usuario), verificando la correcta implementación de validaciones, seguridad, manejo de datos sensibles y consistencia en las operaciones de autenticación y autorización.  
 
 Para mejorar el control de calidad, se realizó un **fork** del proyecto [original](https://github.com/UniExtremadura/GC02-GPS25_Usuario) creando el nuevo repositorio dentro de la organización UniExtremadura —> [usuarios_SQ](https://github.com/UniExtremadura/GC02-GPS25_Usuario_SQ) 
 > No se realizo en el perfil ya que no sabíamos que emplear SonarQube con la organización puede fallar para SonarQube.
+
+> [!IMPORTANT]
+> **SONARQUBE (03/12/2025)**  
+> Debido a fallos detectados en SonarQube durante el día **03/12/2025**,  **mi perfil no reconoce este proyecto como propio**, aun habiéndose realizado el análisis correctamente desde la organización **UniExtremadura**.  
+>  
+> Este problema es un fallo puntual de la plataforma y **no afecta a los resultados del análisis**  ni a la calidad del código evaluado.
 
 Se configuró la conexión entre GitHub y SonarQube según lo explicado en el laboratorio, utilizando GitHub Actions para automatizar el análisis en cada push o pull request.
 
@@ -27,14 +71,14 @@ Inicialmente el microservicio presento un total de **71 issues** de las cuales s
 
 > Nota: aunque SonarQube fue muy útil para detectar problemas, se observó una cantidad notable de falsos positivos derivada del uso de DTOs, lo que requirió una revisión manual cuidadosa para distinguir problemas reales de alertas irrelevantes. 
 
-A partir de ese momento, se procedió a la revisión de los *issues*, priorizando desde los más graves hasta los más triviales, y registrando cada grupo de correcciones con commits descriptivos usando el patrón(_figura 6_)
+A partir de ese momento, se procedió a la revisión de los *issues*, priorizando desde los más graves hasta los más triviales, y registrando cada grupo de correcciones con commits descriptivos usando el patrón:(_figura 6_)
 * commit -m "fixed/<información>"
 
 ![Commits fixed de issues del microservicio Usuarios.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/commitIssuesUsuarios.png)
 > **Figura 6.** _Commits fixed de issues del microservicio Usuarios._
 
-Contamos con commits iniciales para la preparacion del repositorio para SonarQube:
-* Create build.yml -> configuración del action
+Contamos con commits iniciales para la preparación del repositorio para SonarQube:
+* Create build.yml -> configuración del Actions 
 * Create sonar-project.properties -> configuración del proyecto para sonar
 
 > Nota: Se puede observar varios Update de estos archivos, ya que inicialmente fallo el análisis dando un error en build.yml, después se soluciono solo. Parece que SonarQube le falla las primeras conexiones hasta que se hace otros push.
