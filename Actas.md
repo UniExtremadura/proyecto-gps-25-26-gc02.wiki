@@ -290,3 +290,45 @@ recogerá el contenido realizado en la reunión y las decisiones tomadas.
 -   Se ha decidido **posponer la integración de encuestas en las
     comunidades de artistas** para una futura iteración.
 
+# Práctica 4
+
+A continuación, se presentan las actas correspondientes a la **Práctica 4**, redactadas por la secretaria del equipo, **Ada Xiang Ramos**, y firmadas por todos los miembros presentes en cada sesión.
+
+## Acta 1
+**Día:** 01/12/2025  
+**Hora:** 20:15  
+**Miembros presentes:** Rina y Ada
+
+En calidad de secretaria, **Ada Xiang Ramos** procede a la redacción del acta correspondiente a fecha **1 de diciembre de 2025**, donde se recogerá el contenido realizado en la reunión y las decisiones tomadas.  
+
+### Lista de tareas
+- [X] ~~**Rina:** Resolver las issues del microservicio Contenido con SonarQube.~~  
+- [ ] **Jose:** Resolver las issues del microservicio Comunidades con SonarQube.    
+- [ ] **Ada:** Resolver las issues del microservicio Estadísticas con SonarQube.  
+- [ ] **Manuel:** Resolver las issues del microservicio Usuarios y del Frontend con SonarQube.  
+- [ ] **Ada:** Realizar las actas.    
+- [ ] **Todos:** Documentar los cambios ralizados en el código en la Wiki.    
+
+### Contenidos de la reunión
+- Se ha realizado el análisis del microservicio Contenido y, posteriormente, se han resueltos varios issues de severidad **Hight**.  
+
+---
+
+## Acta 2  
+**Día:** 22/12/2025  
+**Hora:** 17:30  
+**Miembros presentes:** Todos  
+
+En calidad de secretaria, **Ada Xiang Ramos** procede a la redacción del acta correspondiente a fecha **3 de diciembre de 2025**, donde se recogerán los contenidos de la reunión.  
+
+### Lista de tareas
+- [X] ~~**Rina:** Resolver las issues del microservicio Contenido con SonarQube.~~  
+- [ ] **Jose:** Resolver las issues del microservicio Comunidades con SonarQube.    
+- [X] **Ada:** Resolver las issues del microservicio Estadísticas con SonarQube.  
+- [X] **Manuel:** Resolver las issues del microservicio Usuarios y del Frontend con SonarQube.  
+- [X] **Ada:** Realizar las actas.    
+- [ ] **Todos:** Documentar los cambios ralizados en el código en la Wiki.    
+
+### Contenidos de la reunión
+- Cada uno ha realiado el análisis del microservicio que se le asignó en la reunión.
+- Algunos miembros no puediron realiar el análisis porque SonarQube se cayó en mitad de la reunión.
