@@ -107,7 +107,10 @@ Contamos con commits iniciales para la preparación del repositorio para SonarQu
 
 
 ## Contenido
+
 En este microservicio se revisa la gestión del contenido, garantizando que las operaciones de creación, consulta y actualización se realicen siguiendo estándares de calidad y evitando problemas de integridad o rendimiento.
+
+Se han arreglado un total de 8 *issues*, que corresponden a la categoría de **high**. En la siguiente gráfica se muestra
 
 ## Estadísticas
 
