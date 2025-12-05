@@ -120,26 +120,59 @@ En la siguiente imagen se muestran los issues resueltos.
 > **Figura .** _Issues resueltos en el microservicio Contenido._
 
 Los issues que se han resuelto son los siguientes:
-### 1\. Definir una constante en vez de duplicar el literal "limit' no puede ser mayor que 100." (4 veces)
 
-Se ha realizado este cambio porque las cadenas literales duplicadas hacen que el proceso de refactorización sea complejo y propenso a errores, ya que cualquier cambio futuro debería propagarse manualmente a todas las instancias.
+### 1\. Añadir el modificador transient a los campos funcionales para excluirlos de la serialización. (4 veces)
 
-  * **Archivo modificado:** `backend/controller/endpoints.py`
-  * **Solución:** Se ha definido la siguiente constante y se ha sustituido en cada aparición:
-    ```python
-    limiteSuperado = "'limit' no puede ser mayor que 100."
+Se ha realizado este cambio porque los objetos de tipo interfaz funcional (como Function o BiFunction) a menudo no son serializables o generan problemas de compatibilidad al intentar persistirlos.
+
+  * **Archivo modificado:** `\src\main\java\io\swagger\configuration\CustomInstantDeserializer.java`
+  * **Solución:** Se ha agregado la palabra clave transient a las declaraciones de los campos:
+    ```java
+      protected final Function<FromIntegerArguments, T> fromMilliseconds;
+      protected final Function<FromDecimalArguments, T> fromNanoseconds;
+      protected final Function<TemporalAccessor, T> parsedToValue;
+      protected final BiFunction<T, ZoneId, T> adjust;"
     ```
+  * **Dentro de este mismo archivo se ha añadido la clausula "default" para el switch realizado en la función **deserialize**  (1 vez)
 
-### 2\. Definir una constante en vez de duplicar el literal "Error interno del servidor" (3 veces)
+### 2\. Implementar la interfaz Serializable en la entidad ElementoEntity. (1 vez)
 
-Al igual que en el caso anterior, la duplicación de cadenas dificulta el mantenimiento y aumenta la deuda técnica.
+Este cambio es debido a una buena práctica y para evitar errores de **NotSerializableException**
 
-  * **Archivo modificado:** `backend/controller/endpoints.py`
-  * **Solución:** Se ha definido la siguiente constante para centralizar el mensaje:
-    ```python
-    errorServidor = "Error interno del servidor."
+  * **Archivo modificado:** `\src\main\java\io\swagger\entity\ElementoEntity.java`
+  * **Solución:** Se han agregado las siguientes modificaciones:
+    ```java
+    import java.io.Serializable;
+
+    @Entity
+    @Table(name = "ELEMENTOS")
+    public class ElementoEntity implements Serializable{
     ```
+### 3\. Documentar bloque vacío en NotUndefinedValidator. (1 vez)
 
+Se ha hecho este cambio debido a que es una buena práctica comentar que no es un bloque vacío por error y para evitar que herramientas como SonarQub comentan este error
+
+  * **Archivo modificado:** `\src\main\java\io\swagger\configuration\NotUndefinedValidator.java`
+  * **Solución:** Se han agregado un comentario dentro del bloque vacío:
+    ```java
+    @Override
+    public void initialize(NotUndefined constraintAnnotation) {
+        // Este método está vacío intencionalmente porque no se requiere inicialización previa.
+    }
+    ```
+### 4\. Habilitar el acceso a campos privados mediante "setAccessible". (1 vez)
+
+Se ha realizado este cambio porque el validador genérico necesita acceder a los valores de los campos del objeto para verificar si son **undefined**.
+
+  * **Archivo modificado:** `\src\main\java\io\swagger\configuration\NotUndefinedValidator.java`
+  * **Solución:** Se ha añadido la llamada field.setAccessible(true) antes de intentar obtener el valor del campo. Dentro de la función "isValid"
+    ```java
+     if (field.getType().equals(JsonNullable.class)){
+           field.setAccessible(true);
+           try {
+               Object value = field.get(addressInformation);
+               .....
+    ```
 ## Estadísticas
 
 El análisis de este microservicio se centra en la calidad del código encargado de recopilar y procesar datos. SonarQube ayuda a detectar posibles cuellos de botella, cálculos redundantes o estructuras poco eficientes.
