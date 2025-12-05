@@ -110,7 +110,35 @@ Contamos con commits iniciales para la preparación del repositorio para SonarQu
 
 En este microservicio se revisa la gestión del contenido, garantizando que las operaciones de creación, consulta y actualización se realicen siguiendo estándares de calidad y evitando problemas de integridad o rendimiento.
 
-Se han arreglado un total de 8 *issues*, que corresponden a la categoría de **high**. En la siguiente gráfica se muestra
+Se han arreglado un total de 8 *issues*, que corresponden a la categoría de **high**. En la siguiente gráfica se muestra la evolución de los fallos.
+
+![Issues resueltos en el microservicio contenido.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/graficaContenido.jpg)
+> **Figura .** _Gráfica de la evolución de los issues de la rama main._
+
+En la siguiente imagen se muestran los issues resueltos.
+![Issues resueltos en el microservicio Contenido.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/fixedContenido.jpg)
+> **Figura .** _Issues resueltos en el microservicio Contenido._
+
+Los issues que se han resuelto son los siguientes:
+### 1\. Definir una constante en vez de duplicar el literal "limit' no puede ser mayor que 100." (4 veces)
+
+Se ha realizado este cambio porque las cadenas literales duplicadas hacen que el proceso de refactorización sea complejo y propenso a errores, ya que cualquier cambio futuro debería propagarse manualmente a todas las instancias.
+
+  * **Archivo modificado:** `backend/controller/endpoints.py`
+  * **Solución:** Se ha definido la siguiente constante y se ha sustituido en cada aparición:
+    ```python
+    limiteSuperado = "'limit' no puede ser mayor que 100."
+    ```
+
+### 2\. Definir una constante en vez de duplicar el literal "Error interno del servidor" (3 veces)
+
+Al igual que en el caso anterior, la duplicación de cadenas dificulta el mantenimiento y aumenta la deuda técnica.
+
+  * **Archivo modificado:** `backend/controller/endpoints.py`
+  * **Solución:** Se ha definido la siguiente constante para centralizar el mensaje:
+    ```python
+    errorServidor = "Error interno del servidor."
+    ```
 
 ## Estadísticas
 
