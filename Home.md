@@ -12,7 +12,7 @@ Aquí encontrarás toda la información relacionada con la planificación, desar
 - [Apartado 5: Backlogs](Backlogs)
 - [Apartado 6: Informes](Informes) 
 - [Apartado 7: Actas](Actas)
-- [Apartado 7: SonarQube](SonarQube)
+- [Apartado 8: SonarQube](SonarQube)
 
 ---
 
