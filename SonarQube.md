@@ -47,6 +47,7 @@ Contamos con commits iniciales para la preparación del repositorio para SonarQu
 * fixed/doble background en Perfil.css
    - Dentro de Perfil.css se encontraba definido doblemente el atributo background, se soluciono eliminando la primera llamada, la segunda definición emplea un var(--blanco-color) que es una manera más correcta de emplear css.
 
+---
 ## Usuarios
 Aquí se analiza la calidad del código empleado en el microservicio [usuarios](https://github.com/UniExtremadura/GC02-GPS25_Usuario), verificando la correcta implementación de validaciones, seguridad, manejo de datos sensibles y consistencia en las operaciones de autenticación y autorización.  
 
@@ -105,7 +106,7 @@ Contamos con commits iniciales para la preparación del repositorio para SonarQu
 * fixed/Visualizacion de errores del catch
    - Dentro varios catch se recogía el error de los try pero no se empleaba, como mejora de monitorización y solución se decidió añadir console.log(error) en todos los catch.
 
-
+---
 ## Contenido
 
 En este microservicio se revisa la gestión del contenido, garantizando que las operaciones de creación, consulta y actualización se realicen siguiendo estándares de calidad y evitando problemas de integridad o rendimiento.
@@ -113,11 +114,11 @@ En este microservicio se revisa la gestión del contenido, garantizando que las 
 Se han arreglado un total de 8 *issues*, que corresponden a la categoría de **high**. En la siguiente gráfica se muestra la evolución de los fallos.
 
 ![Issues resueltos en el microservicio contenido.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/graficaContenido.jpg)
-> **Figura .** _Gráfica de la evolución de los issues de la rama main._
+> **Figura 7.** _Gráfica de la evolución de los issues de la rama main._
 
 En la siguiente imagen se muestran los issues resueltos.
 ![Issues resueltos en el microservicio Contenido.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/fixedContenido.jpg)
-> **Figura .** _Issues resueltos en el microservicio Contenido._
+> **Figura 8.** _Issues resueltos en el microservicio Contenido._
 
 Los issues que se han resuelto son los siguientes:
 
@@ -173,6 +174,7 @@ Se ha realizado este cambio porque el validador genérico necesita acceder a los
                Object value = field.get(addressInformation);
                .....
     ```
+---
 ## Estadísticas
 
 El análisis de este microservicio se centra en la calidad del código encargado de recopilar y procesar datos. SonarQube ayuda a detectar posibles cuellos de botella, cálculos redundantes o estructuras poco eficientes.
@@ -180,12 +182,12 @@ El análisis de este microservicio se centra en la calidad del código encargado
 Se han arreglado todos los *issues* de severidad **High**. Como se puede observar en la gráfica, inicialmente eran 9:
 
 ![Issues resueltos en el microservicio Estadísticas.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/graficaEstadsiticas.png)
-> **Figura .** _Gráfica de la evolución de los issues de la rama main._
+> **Figura 9.** _Gráfica de la evolución de los issues de la rama main._
 
 En la siguiente imagen se muestra un resumen de los *issues* resueltos:
 
 ![Issues resueltos en el microservicio Estadísticas.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/fixedEstadisticas.png)
-> **Figura .** _Issues resueltos en el microservicio Estadísticas._
+> **Figura 10.** _Issues resueltos en el microservicio Estadísticas._
 
 Los principales *issues* que se han solventado son los siguientes:
 
@@ -256,5 +258,149 @@ except Exception:
 
 ## Comunidades
 Aquí SonarQube revisa la lógica de gestión de comunidades, asegurando la correcta interacción entre entidades, la limpieza del código y la detección de errores potenciales que puedan afectar a la estabilidad del sistema.
+
+Inicialmente el microservicio presento un total de **107 issues** de las cuales se han arreglado **32 issues**, incluyendo 1 bloqueador, 4 de severidad alta, 23 de severidad media y 4 de severidad baja, además de **6 falsos positivos**. (_figura 11 y 12_)
+
+(Insertar foto del analisis inicial)
+![Diagrama de issues del microservicio Comunidades.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/sonarComunidadGraf.png)
+> **Figura 11.** _Diagrama de issues del microservicio Comunidades._
+
+![Estado de issues del microservicio Comunidades](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/sonarComunidadErrores.png)
+> **Figura 12.** _Estado de issues del microservicio Comunidades._
+
+
+### 1. Eliminación de la llave secreta de Django.
+Se ha realizado este cambio porque exponer la llave secreta en el código fuente puede comprometer la seguridad de la aplicación, ya que permite a atacantes potenciales realizar ataques como la falsificación de solicitudes entre sitios o la manipulación de sesiones.
+
+  * **Archivo modificado:** `mymicroservice/mymicroservice/settings.py`
+  * **Solución:** Se ha eliminado la llave secreta del archivo y se ha configurado para que se obtenga desde una variable de entorno:
+
+  **Código original:**
+   ```python
+   # SECURITY WARNING: keep the secret key used in production secret!
+   SECRET_KEY = 'django-insecure-8p2#qhd&14@$bkrso-c1hcwr%ji1n-9%0-pr&l@gycei+7c!xz'
+   ``` 
+
+   **Código refactorizado:**
+   ```python
+   import os
+   # SECURITY WARNING: keep the secret key used in production secret!
+   SECRET_KEY = os.environ["SECRET_KEY"]
+   ```
+
+### 2. Añadidas constantes para evitar duplicidad en `palabrasVetadas_controller.py`.
+Se ha realizado este cambio porque la duplicación de cadenas literales dificulta el mantenimiento y aumenta la deuda técnica.
+
+  * **Archivo modificado:** `mymicroservice/comunidades/controller/palabrasVetadas_controller.py`
+  * **Solución:** Se han definido las siguientes constantes y se han sustituido en cada aparición:
+
+   ```python
+   errIdCom = "Falta idComunidad en la URL"
+   errPalabras = "Se espera una lista en el campo 'palabras'"
+   ```
+
+### 3. Añadidas constantes para evitar duplicidad en `publicacion_controller.py`.
+Se ha realizado este cambio porque la duplicación de cadenas literales dificulta el mantenimiento y aumenta la deuda técnica.
+
+  * **Archivo modificado:** `mymicroservice/comunidades/controller/publicacion_controller.py`
+  * **Solución:** Se han definido las siguientes constantes y se han sustituido en cada aparición:
+
+   ```python
+   errIdPubli = "Falta idPublicacion en la URL"
+   errIdCom = "Falta idComunidad en la URL"
+   ```
+
+### 3. Añadidas constantes para evitar duplicidad en `publicacionMeGusta_controller.py`.
+Se ha realizado este cambio porque la duplicación de cadenas literales dificulta el mantenimiento y aumenta la deuda técnica.
+
+  * **Archivo modificado:** `mymicroservice/comunidades/controller/publicacionMeGusta_controller.py`
+  * **Solución:** Se han definido las siguientes constantes y se han sustituido en cada aparición:
+
+   ```python
+   errIdPubli = "Falta idPublicacion en la URL"
+   errIdUs = "Falta idUsuario en el body"
+   ```
+
+### 5. Especificación de la excepción a capturar en `manage.py`.
+Se ha realizado este cambio porque el uso de un bloque `except:` genérico captura todas las excepciones posibles, incluidas aquellas que no deberían ser manejadas en ese punto (como `SystemExit` o `KeyboardInterrupt`). Esto puede ocultar errores inesperados, dificultar la depuración y alterar el flujo normal de finalización del programa.
+
+* **Archivo modificado:** `mymicroservice/manage.py`
+
+* **Solución:** Se ha sustituido el `except:` genérico por `except socket.error:`, limitando la captura de errores únicamente a los problemas de red relacionados con la obtención de la IP local, que es el comportamiento esperado en este bloque.
+
+**Código original:**
+   ```python
+   try:
+               hostname = socket.gethostname()
+               local_ip = socket.gethostbyname(hostname)
+         except:
+               local_ip = "127.0.0.1"
+   ```
+
+**Código refactorizado:**
+   ```python
+   try:
+         hostname = socket.gethostname()
+         local_ip = socket.gethostbyname(hostname)
+      except socket.error:
+         local_ip = "127.0.0.1"
+   ```
+
+### 6. Creación y uso de excepciones personalizadas para la lógica de negocio y errores de infraestructura.
+
+Se ha realizado este cambio para mejorar la semántica, el manejo de errores y la mantenibilidad del código. El uso de la excepción genérica `Exception` dificultaba la identificación precisa del tipo de error ocurrido (por ejemplo, diferenciar entre un recurso no encontrado, un error de validación o un fallo en un servicio externo) y complicaba su tratamiento específico en capas superiores.
+
+* **Archivos modificados:**
+    * `mymicroservice/comunidades/exceptions.py` (Nuevo archivo)
+    * `mymicroservice/comunidades/dao/comunidad_dao.py`
+    * `mymicroservice/comunidades/dao/miembro_dao.py`
+    * `mymicroservice/comunidades/dao/palabrasVetadas_dao.py`
+    * `mymicroservice/comunidades/dao/personasVetadas_dao.py`
+    * `mymicroservice/comunidades/dao/publicacion_dao.py`
+    * `mymicroservice/comunidades/dao/publicacionMeGusta_dao.py`
+
+* **Solución:**
+    1.  Se ha creado un nuevo archivo `exceptions.py` para definir una jerarquía de excepciones personalizadas que heredan de `Exception`. Estas se dividen en errores de infraestructura (base de datos, servicios externos) y errores de reglas de negocio (parámetros faltantes, recurso no encontrado, duplicados).
+    2.  Se han actualizado todos los archivos DAO (Data Access Object) para importar y lanzar estas nuevas excepciones específicas en lugar de la genérica `Exception`.
+
+**Ejemplo de definición de excepciones personalizadas (`exceptions.py`):**
+
+   ```python
+   class ExternalServiceError(Exception):
+      """Se lanza cuando un servicio externo (como el de artistas) devuelve un error."""
+      pass
+
+   class BusinessRuleError(Exception):
+      """Clase base para errores de lógica de negocio (parámetros, no encontrado, etc.)."""
+      pass
+
+   class MissingParameterError(BusinessRuleError):
+      """Se lanza cuando falta un parámetro obligatorio (ej: idComunidad)."""
+      pass
+
+   class NotFoundError(BusinessRuleError):
+      """Se lanza cuando no se encuentra un recurso (ej: Usuario no encontrado)."""
+      pass
+
+   class AlreadyExistsError(BusinessRuleError):
+      """Se lanza cuando algo ya existe (ej: Usuario ya es miembro, Ya ha dado me gusta)."""
+      pass
+   ```
+
+Tras la corrección de estos *issues*, se ha logrado una mejora significativa en la calidad del código del microservicio de comunidades, reduciendo la complejidad y aumentando la seguridad y mantenibilidad del sistema. 
+
+Podemos verlo en las siguientes gráficas:
+
+![Issues resueltos en el microservicio Comunidades.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/fixedComunidadGraf.png)
+> **Figura 13.** _Gráfica de la evolución de los issues de la rama main en el microservicio Comunidades._
+
+En la siguiente imagen se muestran los issues resueltos.
+![Issues resueltos en el microservicio Comunidades.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/fixedComunidad.png)
+> **Figura 14.** _Issues resueltos en el microservicio Comunidades._
+
+Por ultimo, se muestra el registro de commits realizados para solucionar los *issues* detectados:
+
+![Commits fixed de issues del microservicio Comunidades.](https://github.com/UniExtremadura/proyecto-gps-25-26-gc02/blob/main/imagenes/commitsSonnarComunidad.png)
+> **Figura 15.** _Commits fixed de issues del microservicio Comunidades._
 
 ---
